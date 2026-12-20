@@ -1,6 +1,6 @@
 # Mini-LLM: Build a Tiny GPT From Scratch
 
-A small, fully working **GPT-style language model** written in ~250 lines of Python with PyTorch.
+A small, fully working **GPT-style language model** written in ~400 lines of Python (lots of comments) with PyTorch.
 It learns to write English-like text by reading a short story collection, and it runs on a normal laptop in about **30 seconds**.
 
 > New to LLMs? Read **[LLM_GUIDE.md](LLM_GUIDE.md)** first. It explains every concept used here in plain language.
