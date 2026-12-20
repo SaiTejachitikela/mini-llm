@@ -190,24 +190,3 @@ All training options: `python train.py --help`
 | **Architecture** | **Transformer decoder** | **Transformer decoder (same idea!)** |
 
 ---
-
-## 📤 Push this project to GitHub
-
-1. Create an **empty** repository on GitHub named `mini-llm` (don't add a README, because we already have one).
-2. Then run:
-
-```bash
-cd mini-llm
-git remote add origin https://github.com/<your-username>/mini-llm.git
-git branch -M main
-git push -u origin main
-```
-
-The `.gitignore` already excludes `.venv/`, `model.pt` (the trained weights) and caches, so only the source code gets pushed.
-Anyone who clones the repo can recreate the model with `python train.py`.
-
----
-
-## 🙏 Credits
-
-Inspired by Andrej Karpathy's *"Let's build GPT"* lecture and the *"Attention Is All You Need"* paper (Vaswani et al., 2017).
